@@ -1,0 +1,65 @@
+<mxfile host="app.diagrams.net" agent="5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36">
+  <diagram id="2YBvvXClWsGukQMizWep" name="Page-1">
+    <mxGraphModel dx="592" dy="328" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="aM9ryv3xv72pqoxQDRHE-5" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value=":System" vertex="1">
+          <mxGeometry height="420" width="100" x="510" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="yVqJU1noKHuiQqBrd-Nm-9" edge="1" parent="1" source="aM9ryv3xv72pqoxQDRHE-5" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="yVqJU1noKHuiQqBrd-Nm-11" value="DisputeOpend(DisputeID,NegotiationDetails,Contract)">
+          <mxGeometry relative="1" x="-0.0364" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="390" y="180" />
+            </Array>
+            <mxPoint x="435.5" y="180" as="sourcePoint" />
+            <mxPoint x="235.5" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yVqJU1noKHuiQqBrd-Nm-11" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;" value="" vertex="1">
+          <mxGeometry height="420" width="20" x="220" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="0inEDDy7VJ0Sz30lu2TS-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Mediator" vertex="1">
+          <mxGeometry height="30" width="120" x="170" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="0inEDDy7VJ0Sz30lu2TS-17" edge="1" parent="1" source="yVqJU1noKHuiQqBrd-Nm-11" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="aM9ryv3xv72pqoxQDRHE-5" value="proposeResolution(DisputeID,proposalDetails,Reason)">
+          <mxGeometry relative="1" width="80" x="-0.0879" as="geometry">
+            <mxPoint x="1" as="offset" />
+            <Array as="points">
+              <mxPoint x="399.75" y="230" />
+            </Array>
+            <mxPoint x="240" y="230" as="sourcePoint" />
+            <mxPoint x="570" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0inEDDy7VJ0Sz30lu2TS-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="[dispute Open]" vertex="1">
+          <mxGeometry height="30" width="120" x="210" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="0inEDDy7VJ0Sz30lu2TS-19" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;" value="Loop" vertex="1">
+          <mxGeometry height="170" width="460" x="160" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="0inEDDy7VJ0Sz30lu2TS-20" edge="1" parent="1" source="aM9ryv3xv72pqoxQDRHE-5" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="yVqJU1noKHuiQqBrd-Nm-11" value="partiesAnswers(claims,reason)">
+          <mxGeometry relative="1" x="-0.0394" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="420" y="330" />
+            </Array>
+            <mxPoint x="560" y="320" as="sourcePoint" />
+            <mxPoint x="230" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0inEDDy7VJ0Sz30lu2TS-21" edge="1" parent="1" source="yVqJU1noKHuiQqBrd-Nm-11" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="aM9ryv3xv72pqoxQDRHE-5" value="proposeResolution(DisputeID,proposalDetails,Reason)">
+          <mxGeometry relative="1" width="80" x="-0.0273" as="geometry">
+            <mxPoint x="1" as="offset" />
+            <Array as="points">
+              <mxPoint x="340" y="380" />
+            </Array>
+            <mxPoint x="280" y="370" as="sourcePoint" />
+            <mxPoint x="610" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
