@@ -1,0 +1,111 @@
+<mxfile host="app.diagrams.net" pages="2">
+  <diagram name="Review Campaign Compliance" id="ZI2U8pHPf4hHTjRCC6Gq">
+    <mxGraphModel dx="1176" dy="810" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="QnEXTBEmWsK0KGafIDt5-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;Spotlight System&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="120" x="340" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="QnEXTBEmWsK0KGafIDt5-5" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="&lt;b&gt;&lt;font&gt;Compliance Team&lt;/font&gt;&lt;/b&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="30" x="60" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="QnEXTBEmWsK0KGafIDt5-13" edge="1" parent="1" style="html=1;labelBackgroundColor=#ffffff;startArrow=none;startFill=0;startSize=6;endArrow=classic;endFill=1;endSize=6;jettySize=auto;orthogonalLoop=1;strokeWidth=1;dashed=1;fontSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="60" relative="1" width="60" x="0.4174" as="geometry">
+            <Array as="points" />
+            <mxPoint x="400" y="320" as="sourcePoint" />
+            <mxPoint x="70" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QnEXTBEmWsK0KGafIDt5-14" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="80" y="280" as="sourcePoint" />
+            <mxPoint x="400" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QnEXTBEmWsK0KGafIDt5-15" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="80" y="360" as="sourcePoint" />
+            <mxPoint x="390" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QnEXTBEmWsK0KGafIDt5-16" edge="1" parent="1" style="html=1;labelBackgroundColor=#ffffff;startArrow=none;startFill=0;startSize=6;endArrow=classic;endFill=1;endSize=6;jettySize=auto;orthogonalLoop=1;strokeWidth=1;dashed=1;fontSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="60" relative="1" width="60" x="0.4174" as="geometry">
+            <Array as="points" />
+            <mxPoint x="400" y="400" as="sourcePoint" />
+            <mxPoint x="70" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="QnEXTBEmWsK0KGafIDt5-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Review regulated campaign" vertex="1">
+          <mxGeometry height="30" width="170" x="160" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="QnEXTBEmWsK0KGafIDt5-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Display campaign details" vertex="1">
+          <mxGeometry height="30" width="230" x="120" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="QnEXTBEmWsK0KGafIDt5-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Submit review status" vertex="1">
+          <mxGeometry height="30" width="220" x="135" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="QnEXTBEmWsK0KGafIDt5-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Confirm status recorded" vertex="1">
+          <mxGeometry height="30" width="210" x="130" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="5l4rGrWqz674rJ_gL6w7-1" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="QnEXTBEmWsK0KGafIDt5-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="400" y="450" as="sourcePoint" />
+            <mxPoint x="460" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5l4rGrWqz674rJ_gL6w7-2" edge="1" parent="1" source="QnEXTBEmWsK0KGafIDt5-5" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="410" y="350" as="sourcePoint" />
+            <mxPoint x="80" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="hWxxpn0dgz_etdn9GAYs" name="Connect Social Accounts">
+    <mxGraphModel dx="800" dy="551" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="-liHG-rV5KRfpk9ne-_7-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="creator&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="30" x="180" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="tuOL9RnQkXWOJn2BMsJJ-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Connect social account" vertex="1">
+          <mxGeometry height="30" width="180" x="200" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="tuOL9RnQkXWOJn2BMsJJ-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontStyle=1" value="Spotlight System" vertex="1">
+          <mxGeometry height="30" width="120" x="340" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="teFfvd8vAM-M_u11-nHl-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Confirm account Connection" vertex="1">
+          <mxGeometry height="30" width="250" x="180" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="teFfvd8vAM-M_u11-nHl-2" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="200" y="360" as="sourcePoint" />
+            <mxPoint x="400" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CZYPFdLH9kjKT43xVsty-1" edge="1" parent="1" style="html=1;labelBackgroundColor=#ffffff;startArrow=none;startFill=0;startSize=6;endArrow=classic;endFill=1;endSize=6;jettySize=auto;orthogonalLoop=1;strokeWidth=1;dashed=1;fontSize=14;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="60" relative="1" width="60" x="0.53" as="geometry">
+            <Array as="points" />
+            <mxPoint x="400" y="400" as="sourcePoint" />
+            <mxPoint x="200" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yugq1wQfOJbYljcB8NQN-1" edge="1" parent="1" source="-liHG-rV5KRfpk9ne-_7-1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="310" y="400" as="sourcePoint" />
+            <mxPoint x="200" y="530" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yugq1wQfOJbYljcB8NQN-2" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="tuOL9RnQkXWOJn2BMsJJ-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="400" y="560" as="sourcePoint" />
+            <mxPoint x="360" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
